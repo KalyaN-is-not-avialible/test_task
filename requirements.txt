@@ -1,0 +1,21 @@
+# Python 3.11.5
+# pinned for reproducibility (versions match the venv used for training)
+
+# core ML
+torch==2.2.2
+torchvision==0.17.2
+ultralytics==8.4.48
+
+# numerical / image
+numpy<2                  # torch 2.2.x is not numpy-2 compatible
+opencv-python==4.10.0.84
+tifffile==2026.3.3
+Pillow==12.2.0
+
+# data / config
+PyYAML==6.0.3
+pandas==3.0.2
+
+# viz / progress
+matplotlib==3.10.9
+tqdm==4.67.3
